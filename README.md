@@ -1,16 +1,17 @@
 # Founder Fundraising OS
 
-**Everything a founder needs to raise a round - from deciding the stage to wired funds.** — built in-house by [Skill&nbsp;Me](https://skillme.dev).
+**Everything a founder needs to raise a round - from deciding the stage to wired funds.** — built in-house by [Skill&nbsp;Me](https://skillme.dev/?utm_source=github&utm_medium=readme&utm_campaign=pack-founder-fundraising-os).
 
 The complete operating system for raising venture capital, end to end. Decide your stage, amount, and valuation; run an honest readiness audit; model your cap table and dilution; build the pitch deck and narrative; size the market and financials; assemble a staged data room; shape the team story and key hires. Then run the raise like a sales process: target the right VCs and angels with warm paths, manage the pipeline to manufacture momentum, drill the pitch and the hard Q&A, pass diligence, negotiate the term sheet, choose SAFE vs priced, and drive the close to cash. Every skill is operator-grade with concrete checklists and deliverables.
 
-⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
-
 ## Install
 
-- **From the catalog:** [skillme.dev/pack/founder-fundraising-os](https://skillme.dev/pack/founder-fundraising-os) — install the whole pack into Claude in one step.
+- **Claude, ChatGPT, Codex, Cursor (connector):** [install the whole pack from skillme.dev](https://skillme.dev/pack/founder-fundraising-os?utm_source=github&utm_medium=readme&utm_campaign=pack-founder-fundraising-os) — one connection, then ask for any skill by name.
+- **As files for Codex, Cursor, or Claude Code:** `npx @skillme/cli add fundraising-stage-selector fundraise-readiness-audit cap-table-manager market-sizing financial-planner fundraising-narrative pitch-deck-builder data-room-builder fundraise-team-hiring investor-targeting vc-pitch-email investor-pipeline-crm investor-update-writer pitch-practice-coach series-a-readiness due-diligence-checklist term-sheet-explainer safe-vs-priced-round term-sheet-negotiation fundraise-closing-mechanics --target all`
 - **With the skills CLI:** `npx skills add SkillMedev/founder-fundraising-os`
-- **Manually:** copy any `skills/<slug>/SKILL.md` into your Claude skills directory.
+- **Manually:** copy any `skills/<slug>/SKILL.md` into `.agents/skills/`, `.cursor/skills/`, or `.claude/skills/`.
+
+⭐ **If this is useful, star the repo** — it's how we gauge what to build next.
 
 ## Skills in this pack
 
@@ -38,4 +39,4 @@ The complete operating system for raising venture capital, end to end. Decide yo
 ## License
 
 MIT — see [LICENSE](LICENSE). Skills are portable `SKILL.md` files; the canonical
-copies live in the [Skill&nbsp;Me catalog](https://skillme.dev).
+copies live in the [Skill&nbsp;Me catalog](https://skillme.dev/browse?utm_source=github&utm_medium=readme&utm_campaign=pack-founder-fundraising-os).
